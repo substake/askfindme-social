@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "LvZ18QRrJ5ZbabfVGt-At",
+      "name": "Aachener Comedy Clash - FINALE",
+      "url": "https://www.universe.com/events/aachener-comedy-clash-finale-tickets-1F5G3B?ref=ticketmaster",
+      "date": "2026-12-03",
+      "time": "20:00:00",
+      "venue": "Kurhaus Aachen",
+      "city": "Aachen",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917pgQV",
+      "image": "https://s1.ticketm.net/dam/a/e82/a7a54455-9a30-4095-b52d-12555b554e82_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvjZ_kGkSdiHCT",
+      "name": "Las Vegas Raiders vs. Denver Broncos",
+      "url": "https://www.ticketmaster.com/las-vegas-raiders-vs-denver-broncos-las-vegas-nevada-12-20-2026/event/1700646CC3B3C3BF",
+      "date": "2026-12-20",
+      "time": "13:25:00",
+      "venue": "Allegiant Stadium",
+      "city": "Las Vegas",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171oVV",
+      "image": "https://s1.ticketm.net/dam/a/608/ad100b89-b729-4822-8165-5b626c21a608_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G6Cn6EitW",
+      "name": "Rapunzel Pantomime",
+      "url": "https://www.ticketmaster.ie/rapunzel-pantomime-dublin-24-12-2026/event/180064EA879ECA7D",
+      "date": "2026-12-24",
+      "time": "14:30:00",
+      "venue": "Ambassador Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ9171qqV",
+      "image": "https://s1.ticketm.net/dam/a/d6e/7a3bd01c-214c-4da5-a9fc-7ec156f97d6e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kb31pOE",
+      "name": "James Smith - GOLDEN AGE EUROPE TOUR 2026",
+      "url": "https://www.ticketmaster.de/event/james-smith-golden-age-europe-tour-2026-tickets/612296827?language=en-us",
+      "date": "2026-12-02",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ9173mgV",
+      "image": "https://s1.ticketm.net/dam/a/759/db5de638-f4b5-4a48-8369-37f39bbc6759_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1A_Zkf6GkeEHbvL",
+      "name": "Phoenix Suns vs. Atlanta Hawks",
+      "url": "https://www.ticketmaster.com/phoenix-suns-vs-atlanta-hawks-phoenix-arizona-12-14-2026/event/19006507A7F1805F",
+      "date": "2026-12-14",
+      "time": "19:00:00",
+      "venue": "Mortgage Matchup Center",
+      "city": "Phoenix",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171oZf",
+      "image": "https://s1.ticketm.net/dam/a/c62/0636ff21-e369-4b8c-bee4-214ea0a81c62_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Aachener Comedy Clash - FINALE, Aachen, Germany, Thu 3 Dec. Image: Ticketmaster.",
+    "Las Vegas Raiders vs. Denver Broncos, Las Vegas, United States Of America, Sun 20 Dec. Image: Ticketmaster.",
+    "Rapunzel Pantomime, Dublin, Ireland, Thu 24 Dec. Image: Ticketmaster.",
+    "James Smith - GOLDEN AGE EUROPE TOUR 2026, Berlin, Germany, Wed 2 Dec. Image: Ticketmaster.",
+    "Phoenix Suns vs. Atlanta Hawks, Phoenix, United States Of America, Mon 14 Dec. Image: Ticketmaster."
+  ]
+}
