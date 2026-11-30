@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "LvZ18Qrr8uy-bRZvqp13m",
+      "name": "BENNETT",
+      "url": "https://www.universe.com/events/bennett-tickets-4PFLYN?ref=ticketmaster",
+      "date": "2026-12-05",
+      "time": "22:00:00",
+      "venue": "KARREE",
+      "city": "Freiburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917jf07",
+      "image": "https://images.universe.com/14a13023-387e-457a-91c1-1422737b934b/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ16v7KZo7x",
+      "name": "Beth Hart",
+      "url": "https://www.ticketmaster.nl/event/beth-hart-tickets/1113011122?language=en-us",
+      "date": "2026-12-04",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Amsterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Music",
+      "attractionId": "K8vZ91714U7",
+      "image": "https://s1.ticketm.net/dam/a/e13/c658111b-8230-4942-b7a3-7c3ba017be13_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1k-_bdFZ",
+      "name": "Kanii",
+      "url": "https://www.ticketmaster.de/event/kanii-tickets/859603200?language=en-us",
+      "date": "2026-12-31",
+      "time": "",
+      "venue": "",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917hjXf",
+      "image": "https://s1.ticketm.net/dam/a/c34/7e6282ec-ade5-4acf-ab8b-0a4663085c34_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vvG1zZ_8p394ar",
+      "name": "Atlanta Hawks vs. Philadelphia 76ers",
+      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-philadelphia-76ers-atlanta-georgia-12-04-2026/event/0E006505925D525E",
+      "date": "2026-12-04",
+      "time": "19:00:00",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ91718XV",
+      "image": "https://s1.ticketm.net/dam/a/ae2/5beb62d8-2c29-4c5c-aa7d-c7513e229ae2_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vv178Z_8GkDIS3wJ",
+      "name": "Chicago Bulls vs. Los Angeles Lakers",
+      "url": "https://www.ticketmaster.com/chicago-bulls-vs-los-angeles-lakers-chicago-illinois-01-02-2027/event/0400650EE8CD2CA6",
+      "date": "2027-01-02",
+      "time": "19:00:00",
+      "venue": "United Center",
+      "city": "Chicago",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ91718X0",
+      "image": "https://s1.ticketm.net/dam/a/172/074c3535-bfcf-49e2-a0f9-03d947862172_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "BENNETT, Freiburg, Germany, Sat 5 Dec. Image: Ticketmaster.",
+    "Beth Hart, Amsterdam, Netherlands, Fri 4 Dec. Image: Ticketmaster.",
+    "Kanii, Berlin, Germany, Thu 31 Dec. Image: Ticketmaster.",
+    "Atlanta Hawks vs. Philadelphia 76ers, Atlanta, United States Of America, Fri 4 Dec. Image: Ticketmaster.",
+    "Chicago Bulls vs. Los Angeles Lakers, Chicago, United States Of America, Sat 2 Jan. Image: Ticketmaster."
+  ]
+}
