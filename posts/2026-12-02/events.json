@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "LvZ18QLFQhseijZZvsRmM",
+      "name": "WIR ARBEITEN DRAN - Stand-up Comedy Berlin",
+      "url": "https://www.universe.com/events/wir-arbeiten-dran-stand-up-comedy-berlin-tickets-LF359S?ref=ticketmaster",
+      "date": "2026-12-07",
+      "time": "20:00:00",
+      "venue": "Oblomov Kreuzkoelln",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917OAy0",
+      "image": "https://s1.ticketm.net/dam/a/3db/3b7b1928-e3d8-4133-9226-180b4cdc83db_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "G5diZ_o6taI_a",
+      "name": "New York Knicks vs. Brooklyn Nets",
+      "url": "https://www.ticketmaster.com/new-york-knicks-vs-brooklyn-nets-new-york-new-york-12-27-2026/event/3B006511E9268649",
+      "date": "2026-12-27",
+      "time": "18:00:00",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o57",
+      "image": "https://s1.ticketm.net/dam/a/948/1ab22e1c-86d1-44b3-8678-f6e9f441c948_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kPkFFv_",
+      "name": "Murda - UZAY TOUR",
+      "url": "https://www.ticketmaster.de/event/murda-uzay-tour-tickets/946208059?language=en-us",
+      "date": "2026-12-12",
+      "time": "19:00:00",
+      "venue": "Mojo Club",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917QDr7",
+      "image": "https://s1.ticketm.net/dam/a/826/8240ec8d-8c56-43db-8cc0-51a3f09f0826_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ1kC6A40O",
+      "name": "Dé theatersensatie Harry Potter",
+      "url": "https://www.ticketmaster.nl/event/de-theatersensatie-harry-potter-tickets/387155920?language=en-us",
+      "date": "2027-01-15",
+      "time": "19:00:00",
+      "venue": "AFAS Cirus Theater",
+      "city": "Den Haag",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917p1_0",
+      "image": "https://s1.ticketm.net/dam/a/fe1/e1a3cb8b-1a55-4030-899c-73dba790efe1_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "k7vGF_FN-LZzc",
+      "name": "New York Jets v. Minnesota Vikings",
+      "url": "https://www.ticketmaster.com/new-york-jets-v-minnesota-vikings-east-rutherford-new-jersey-01-03-2027/event/00006488E17C0E2D",
+      "date": "2027-01-03",
+      "time": "13:00:00",
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171oGV",
+      "image": "https://s1.ticketm.net/dam/a/d64/bc7ee1fb-9740-4578-9a39-9006c9821d64_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "WIR ARBEITEN DRAN - Stand-up Comedy Berlin, Berlin, Germany, Mon 7 Dec. Image: Ticketmaster.",
+    "New York Knicks vs. Brooklyn Nets, New York, United States Of America, Sun 27 Dec. Image: Ticketmaster.",
+    "Murda - UZAY TOUR, Hamburg, Germany, Sat 12 Dec. Image: Ticketmaster.",
+    "Dé theatersensatie Harry Potter, Den Haag, Netherlands, Fri 15 Jan. Image: Ticketmaster.",
+    "New York Jets v. Minnesota Vikings, East Rutherford, United States Of America, Sun 3 Jan. Image: Ticketmaster."
+  ]
+}
