@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZ2qZ1kjJANef",
+      "name": "Alex Ubago",
+      "url": "https://www.ticketmaster.es/event/alex-ubago-tickets/726163094?language=en-us",
+      "date": "2026-12-10",
+      "time": "21:00:00",
+      "venue": "Auditorio Roig Arena",
+      "city": "Valencia",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917GQg7",
+      "image": "https://s1.ticketm.net/dam/a/744/b3f60966-8565-4fc7-9370-ae9a4c97e744_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZ_8GkSn6Dat",
+      "name": "Kneecap",
+      "url": "https://www.ticketmaster.ie/kneecap-dublin-16-12-2026/event/1800650CEA1FB269",
+      "date": "2026-12-16",
+      "time": "18:30:00",
+      "venue": "3Arena",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917boF0",
+      "image": "https://s1.ticketm.net/dam/a/988/c872f7f0-57ab-45a9-a1ad-c4b968de5988_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kkpF-Ce",
+      "name": "Dresdner Weihnachts-Circus - Abend-Show 18:30 Uhr",
+      "url": "https://www.ticketmaster.de/event/dresdner-weihnachts-circus-abend-show-1830-uhr-tickets/196221382?language=en-us",
+      "date": "2026-12-11",
+      "time": "18:30:00",
+      "venue": "Dresdner Weihnachts-Circus",
+      "city": "Dresden",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917fHDf",
+      "image": "https://s1.ticketm.net/dam/a/ded/98f6f805-2895-4a21-b4e7-ae32ce204ded_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16vav1bG_",
+      "name": "JOHNO37 - Tour 2026",
+      "url": "https://www.ticketmaster.de/event/johno37-tour-2026-tickets/1241298319?language=en-us",
+      "date": "2026-12-07",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Frankfurt am Main",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917rHLf",
+      "image": "https://s1.ticketm.net/dam/a/41e/a64ba47b-0f72-4484-ad89-f225aa34341e_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1A9Zk3dGkdpXTsJ",
+      "name": "Eagles Live at Sphere",
+      "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-01-16-2027/event/17006483D6FBFC66",
+      "date": "2027-01-16",
+      "time": "20:30:00",
+      "venue": "Sphere",
+      "city": "Las Vegas",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Music",
+      "attractionId": "K8vZ9171ob7",
+      "image": "https://s1.ticketm.net/dam/a/531/e32ef1da-b869-442c-9357-428baa6f0531_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Alex Ubago, Valencia, Spain, Thu 10 Dec. Image: Ticketmaster.",
+    "Kneecap, Dublin, Ireland, Wed 16 Dec. Image: Ticketmaster.",
+    "Dresdner Weihnachts-Circus - Abend-Show 18:30 Uhr, Dresden, Germany, Fri 11 Dec. Image: Ticketmaster.",
+    "JOHNO37 - Tour 2026, Frankfurt am Main, Germany, Mon 7 Dec. Image: Ticketmaster.",
+    "Eagles Live at Sphere, Las Vegas, United States Of America, Sat 16 Jan. Image: Ticketmaster."
+  ]
+}
