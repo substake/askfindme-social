@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "vv177Z_8GkwfJ_Kh",
+      "name": "Boston Celtics vs. Washington Wizards",
+      "url": "https://www.ticketmaster.com/boston-celtics-vs-washington-wizards-boston-massachusetts-12-16-2026/event/0100650C949994DB",
+      "date": "2026-12-16",
+      "time": "19:00:00",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ91718Xf",
+      "image": "https://s1.ticketm.net/dam/a/158/e8147ef7-aaf2-4be3-be49-815e08d32158_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vv1A7ZkoKGkd-5hQF",
+      "name": "Chicago Bears vs. Green Bay Packers",
+      "url": "https://www.ticketmaster.com/chicago-bears-vs-green-bay-packers-chicago-illinois-12-25-2026/event/04006453E12DB688",
+      "date": "2026-12-25",
+      "time": "12:00:00",
+      "venue": "Soldier Field",
+      "city": "Chicago",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171ou7",
+      "image": "https://s1.ticketm.net/dam/a/059/29652330-2f3e-489d-905d-22927a14d059_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QIJGAPTpy2cRw1Yi",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-H9PRQJ?ref=ticketmaster",
+      "date": "2026-12-12",
+      "time": "19:00:00",
+      "venue": "Goldfinger Club Köln",
+      "city": "Cologne",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917L_x0",
+      "image": "https://s1.ticketm.net/dam/a/f54/76407821-d9bf-4352-8bd9-be11bb3dbf54_SOURCE",
+      "imageWidth": 2049,
+      "imageCredit": "Lachkater Tickets"
+    },
+    {
+      "id": "16vOZbUC4G7ihKy",
+      "name": "Mrs. Doubtfire",
+      "url": "https://www.ticketmaster.ie/mrs-doubtfire-dublin-29-12-2026/event/1800636395B1B4F9",
+      "date": "2026-12-29",
+      "time": "19:30:00",
+      "venue": "Bord Gáis Energy Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917h4YV",
+      "image": "https://s1.ticketm.net/dam/a/190/5ad6dc40-d46d-4903-9ccb-632678bc4190_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G6udeSxpW",
+      "name": "Mammoth",
+      "url": "https://www.ticketmaster.ie/mammoth-dublin-15-12-2026/event/180064D0C2CE25BD",
+      "date": "2026-12-15",
+      "time": "19:00:00",
+      "venue": "The Academy",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917_9Z7",
+      "image": "https://s1.ticketm.net/dam/a/deb/901247e2-b614-46dd-b7be-3f2dde7ffdeb_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Boston Celtics vs. Washington Wizards, Boston, United States Of America, Wed 16 Dec. Image: Ticketmaster.",
+    "Chicago Bears vs. Green Bay Packers, Chicago, United States Of America, Fri 25 Dec. Image: Ticketmaster.",
+    "Lachkater Die Stand Up Comedy Show, Cologne, Germany, Sat 12 Dec. Image: Ticketmaster.",
+    "Mrs. Doubtfire, Dublin, Ireland, Tue 29 Dec. Image: Ticketmaster.",
+    "Mammoth, Dublin, Ireland, Tue 15 Dec. Image: Ticketmaster."
+  ]
+}
