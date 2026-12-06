@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "1kkZvN3_GAuWiWI",
+      "name": "Brad Williams: Tall Tales Tour",
+      "url": "https://www.ticketmaster.ie/brad-williams-tall-tales-tour-dublin-18-12-2026/event/180063499DF6CF68",
+      "date": "2026-12-18",
+      "time": "20:00:00",
+      "venue": "Ambassador Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917uABV",
+      "image": "https://s1.ticketm.net/dam/a/13c/0c862ded-fce2-4a39-9b58-7e63a13f813c_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "G5diZ_2kszfoR",
+      "name": "New York Rangers vs. New Jersey Devils",
+      "url": "https://www.ticketmaster.com/new-york-rangers-vs-new-jersey-new-york-new-york-12-22-2026/event/3B0064F1B1E1446F",
+      "date": "2026-12-22",
+      "time": "19:00:00",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o87",
+      "image": "https://s1.ticketm.net/dam/a/ea0/6f2e2a07-db6a-4f14-85ed-ee9ec4970ea0_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QRcyBZyGUDz1hOe6",
+      "name": "De los 40 Tambien Se sale.",
+      "url": "https://www.universe.com/events/de-los-40-tambien-se-sale-tickets-MNGXYK?ref=ticketmaster",
+      "date": "2026-12-11",
+      "time": "22:00:00",
+      "venue": "Palacio de la Prensa",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917x2Nf",
+      "image": "https://images.universe.com/79924e0c-eaaa-4d75-87e3-4e7157ffb52c/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17GZv0G62R7U7nP",
+      "name": "Brooklyn Nets v. Boston Celtics (Kids Day)",
+      "url": "https://www.ticketmaster.com/brooklyn-nets-v-boston-celtics-kids-brooklyn-new-york-12-13-2026/event/300064FBC4D84AA5",
+      "date": "2026-12-13",
+      "time": "15:00:00",
+      "venue": "Barclays Center",
+      "city": "Brooklyn",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o5f",
+      "image": "https://s1.ticketm.net/dam/a/593/de5707a0-fc3b-4ad8-bdfc-4f880b488593_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G65JPruJz",
+      "name": "Sawyer Hill",
+      "url": "https://www.ticketmaster.ie/sawyer-hill-dublin-10-01-2027/event/180064B9A578D9B8",
+      "date": "2027-01-10",
+      "time": "19:00:00",
+      "venue": "Green Room at The Academy",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917j-AV",
+      "image": "https://s1.ticketm.net/dam/a/476/a225c5f7-96fd-4455-8cc4-3e226478f476_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Brad Williams: Tall Tales Tour, Dublin, Ireland, Fri 18 Dec. Image: Ticketmaster.",
+    "New York Rangers vs. New Jersey Devils, New York, United States Of America, Tue 22 Dec. Image: Ticketmaster.",
+    "De los 40 Tambien Se sale., Madrid, Spain, Fri 11 Dec. Image: Ticketmaster.",
+    "Brooklyn Nets v. Boston Celtics (Kids Day), Brooklyn, United States Of America, Sun 13 Dec. Image: Ticketmaster.",
+    "Sawyer Hill, Dublin, Ireland, Sun 10 Jan. Image: Ticketmaster."
+  ]
+}
