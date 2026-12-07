@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "1AbZkfNGkecMi6M",
+      "name": "Almost Monday - Thank God It's Almost Monday Tour",
+      "url": "https://www.ticketmaster.ie/almost-monday-thank-god-its-almost-dublin-20-01-2027/event/18006523ADDEC1F7",
+      "date": "2027-01-20",
+      "time": "19:00:00",
+      "venue": "The Button Factory",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917bktV",
+      "image": "https://s1.ticketm.net/dam/a/1be/66556c95-1619-455e-8f83-5277a9bec1be_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Almost Monday Tour"
+    },
+    {
+      "id": "Z698xZC2Z16vqN4z0A",
+      "name": "Winterspektakel Hamburg",
+      "url": "https://www.ticketmaster.de/event/winterspektakel-hamburg-tickets/1763578905?language=en-us",
+      "date": "2026-12-13",
+      "time": "12:00:00",
+      "venue": "Kuppel (Trabrennbahn Bahrenfeld)",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917brkV",
+      "image": "https://s1.ticketm.net/dam/a/fbb/cdd58934-dfbe-49ea-9c11-4bb930561fbb_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AdfZbgGkD4KDQt",
+      "name": "Beetlejuice",
+      "url": "https://theatre.ticketmaster.co.uk/book/1HM82-beetlejuice/#perf=1HM82-78&date=2027-01-02&time=3.00PM",
+      "date": "2027-01-02",
+      "time": "14:30:00",
+      "venue": "Prince Edward Theatre",
+      "city": "London",
+      "countryCode": "GB",
+      "country": "Great Britain",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917Q8I7",
+      "image": "https://s1.ticketm.net/dam/a/5b5/1de6e373-881b-47dc-8a4a-d9e4eadd85b5_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AdbZ_aGkUC9oEs",
+      "name": "Five Finger Death Punch",
+      "url": "https://www.ticketmaster.co.uk/five-finger-death-punch-glasgow-17-01-2027/event/3600649D8E5D19F1",
+      "date": "2027-01-17",
+      "time": "18:30:00",
+      "venue": "OVO Hydro",
+      "city": "Glasgow",
+      "countryCode": "GB",
+      "country": "Great Britain",
+      "category": "Music",
+      "attractionId": "K8vZ917GCJ7",
+      "image": "https://s1.ticketm.net/dam/a/253/b53fa94f-d21a-4b07-8822-7e00b6142253_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "k7vGF_a6eRmZe",
+      "name": "New York Giants vs. Cleveland Browns",
+      "url": "https://www.ticketmaster.com/new-york-giants-vs-cleveland-browns-east-rutherford-new-jersey-12-20-2026/event/00006491C2BEE002",
+      "date": "2026-12-20",
+      "time": "13:00:00",
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171oCf",
+      "image": "https://s1.ticketm.net/dam/a/d08/160b9eab-e52b-49eb-8413-6fecab653d08_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Almost Monday - Thank God It's Almost Monday Tour, Dublin, Ireland, Wed 20 Jan. Image: Ticketmaster.",
+    "Winterspektakel Hamburg, Hamburg, Germany, Sun 13 Dec. Image: Ticketmaster.",
+    "Beetlejuice, London, Great Britain, Sat 2 Jan. Image: Ticketmaster.",
+    "Five Finger Death Punch, Glasgow, Great Britain, Sun 17 Jan. Image: Ticketmaster.",
+    "New York Giants vs. Cleveland Browns, East Rutherford, United States Of America, Sun 20 Dec. Image: Ticketmaster."
+  ]
+}
