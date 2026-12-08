@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z7r9jZ1AAZt4z",
+      "name": "Minnesota Timberwolves vs. Phoenix Suns",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZt4z",
+      "date": "2026-12-21",
+      "time": "19:00:00",
+      "venue": "Target Center",
+      "city": "Minneapolis",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o10",
+      "image": "https://s1.ticketm.net/dam/a/c70/98044e71-9085-471b-9f21-78525c745c70_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ1k_srbbk",
+      "name": "Max Amini",
+      "url": "https://www.ticketmaster.nl/event/max-amini-tickets/671798606?language=en-us",
+      "date": "2027-01-15",
+      "time": "21:00:00",
+      "venue": "de Doelen",
+      "city": "Rotterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ9178tWf",
+      "image": "https://s1.ticketm.net/dam/a/960/ab8e2d71-4b2e-4d4c-b9c3-542f2a73b960_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QRD8yeuCgKyNWrd-",
+      "name": "Test Cats - Comedy Show",
+      "url": "https://www.universe.com/events/test-cats-comedy-show-tickets-013MRX?ref=ticketmaster",
+      "date": "2026-12-13",
+      "time": "20:00:00",
+      "venue": "Phat Cat Comedy Club",
+      "city": "Leipzig",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917x4wV",
+      "image": "https://s1.ticketm.net/dam/a/530/af50db04-c255-45be-bb2b-8f3de1a2a530_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Phat Comedy tickets"
+    },
+    {
+      "id": "LvZ18QtOonp_6QKS_7P78",
+      "name": "Soularplexus",
+      "url": "https://www.universe.com/events/soularplexus-tickets-8ZC5P4?ref=ticketmaster",
+      "date": "2026-12-12",
+      "time": "19:00:00",
+      "venue": "Treffpunkt Neu-Isenburg",
+      "city": "Neu-Isenburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917-Ocf",
+      "image": "https://s1.ticketm.net/dam/a/421/169f8ca0-70bd-4db5-b784-658888a8c421_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Soularplexus Tickets"
+    },
+    {
+      "id": "1kkZv0P9GA1PgjG",
+      "name": "The Milk Carton Kids",
+      "url": "https://www.ticketmaster.ie/the-milk-carton-kids-dublin-19-01-2027/event/180064957A97570C",
+      "date": "2027-01-19",
+      "time": "19:00:00",
+      "venue": "3Olympia Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ9172hT0",
+      "image": "https://s1.ticketm.net/dam/a/2e8/06c7c00c-d04d-4d05-bd3f-e84aab4702e8_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Minnesota Timberwolves vs. Phoenix Suns, Minneapolis, United States Of America, Mon 21 Dec. Image: Ticketmaster.",
+    "Max Amini, Rotterdam, Netherlands, Fri 15 Jan. Image: Ticketmaster.",
+    "Test Cats - Comedy Show, Leipzig, Germany, Sun 13 Dec. Image: Ticketmaster.",
+    "Soularplexus, Neu-Isenburg, Germany, Sat 12 Dec. Image: Ticketmaster.",
+    "The Milk Carton Kids, Dublin, Ireland, Tue 19 Jan. Image: Ticketmaster."
+  ]
+}
