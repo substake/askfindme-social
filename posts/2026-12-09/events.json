@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "LvZ18Qbc8EkDV-ZZv9oBU",
+      "name": "Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo",
+      "url": "https://www.universe.com/events/tablao-flamenco-1911-el-tablao-mas-antiguo-del-mundo-tickets-96BY2G?ref=ticketmaster",
+      "date": "2026-12-14",
+      "time": "22:30:00",
+      "venue": "Tablao Flamenco 1911",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917L9C0",
+      "image": "https://images.universe.com/efd2b4ee-1942-4f14-90f5-a22cfcc918a1/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18Q3pWt_-H2ZZibiDm",
+      "name": "Mannheim | Chaos Comedy Club",
+      "url": "https://www.universe.com/events/mannheim-chaos-comedy-club-tickets-ZJ8WGS?ref=ticketmaster",
+      "date": "2026-12-13",
+      "time": "19:00:00",
+      "venue": "Das KULT Kleinkunst",
+      "city": "Braunschweig",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917qkxV",
+      "image": "https://s1.ticketm.net/dam/a/eb7/b4a55232-2d52-485a-a0e0-99cd5055deb7_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Chaos Comedy Club Tickets"
+    },
+    {
+      "id": "1AbZkfNGkdPURjh",
+      "name": "Isaiah Rashad",
+      "url": "https://www.ticketmaster.ie/isaiah-rashad-dublin-10-01-2027/event/18006523E5DAF71B",
+      "date": "2027-01-10",
+      "time": "19:00:00",
+      "venue": "The Academy",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ9172HJV",
+      "image": "https://s1.ticketm.net/dam/a/2b3/d3c09135-2615-4cde-a37a-743ac37c42b3_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kupFFA6",
+      "name": "Amorphis - Borderlands Tour 2027",
+      "url": "https://www.ticketmaster.de/event/amorphis-borderlands-tour-2027-tickets/356208147?language=en-us",
+      "date": "2027-01-23",
+      "time": "19:00:00",
+      "venue": "",
+      "city": "Leipzig",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ91710fV",
+      "image": "https://s1.ticketm.net/dam/a/1e3/0455dedd-770e-4805-9fe2-621aec2041e3_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZ2qZ1k-NGUFw",
+      "name": "Jay Wheeler",
+      "url": "https://www.ticketmaster.es/event/jay-wheeler-tickets/863336232?language=en-us",
+      "date": "2026-12-19",
+      "time": "20:30:00",
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917_hEf",
+      "image": "https://s1.ticketm.net/dam/a/132/db71831d-3528-4604-abe7-9bda01190132_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Tablao Flamenco 1911: El Tablao Más Antiguo del Mundo, Madrid, Spain, Mon 14 Dec. Image: Ticketmaster.",
+    "Mannheim | Chaos Comedy Club, Braunschweig, Germany, Sun 13 Dec. Image: Ticketmaster.",
+    "Isaiah Rashad, Dublin, Ireland, Sun 10 Jan. Image: Ticketmaster.",
+    "Amorphis - Borderlands Tour 2027, Leipzig, Germany, Sat 23 Jan. Image: Ticketmaster.",
+    "Jay Wheeler, Barcelona, Spain, Sat 19 Dec. Image: Ticketmaster."
+  ]
+}
