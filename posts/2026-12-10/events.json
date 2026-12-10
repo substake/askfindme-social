@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "vvG1IZ_km0WCpA",
+      "name": "Los Angeles Chargers V San Francisco 49ers",
+      "url": "https://www.ticketmaster.com/los-angeles-chargers-v-san-francisco-inglewood-california-12-17-2026/event/0A00646BA4F4E585",
+      "date": "2026-12-17",
+      "time": "17:15:00",
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171og0",
+      "image": "https://s1.ticketm.net/dam/a/1b3/74185b13-c819-4c0a-aa1f-553bd8fe91b3_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Resized to meet normal 2426 specs compared to alternate that wasn't appearing in search bar results."
+    },
+    {
+      "id": "LvZ18Q-h_H05_MZZJez8f",
+      "name": "VOODOO JÜRGENS und die \"Ansa Panier\" LIVE 2026",
+      "url": "https://www.universe.com/events/voodoo-jurgens-und-die-ansa-panier-live-2026-tickets-Q6RTDY?ref=ticketmaster",
+      "date": "2026-12-17",
+      "time": "19:00:00",
+      "venue": "Zauberberg",
+      "city": "Passau",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917boCf",
+      "image": "https://images.universe.com/c1830cf9-8a60-4633-be5a-6fb3232a4fa8/-/resize/1200x/-/crop/1200x1200/0,0/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vvG1IZ_kpF6ff1",
+      "name": "Los Angeles Rams vs. Dallas Cowboys",
+      "url": "https://www.ticketmaster.com/los-angeles-rams-vs-dallas-cowboys-inglewood-california-12-20-2026/event/0A006465881D450A",
+      "date": "2026-12-20",
+      "time": "13:25:00",
+      "venue": "SoFi Stadium",
+      "city": "Inglewood",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ91719t0",
+      "image": "https://s1.ticketm.net/dam/a/67f/3cfc8709-40a2-4146-954d-aeb4ae2b567f_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ16vk3j7Z3",
+      "name": "& JULIET",
+      "url": "https://www.ticketmaster.nl/event/-juliet-tickets/1192704012?language=en-us",
+      "date": "2027-01-09",
+      "time": "15:00:00",
+      "venue": "Beatrix Theater",
+      "city": "Utrecht",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917j9D0",
+      "image": "https://s1.ticketm.net/dam/a/b0b/59d3b5bf-3295-4d48-bb27-ef6964e53b0b_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZ_KGkDIUJyP",
+      "name": "Million Dollar Quartet",
+      "url": "https://www.ticketmaster.ie/million-dollar-quartet-dublin-21-01-2027/event/1800653EE8DA6E65",
+      "date": "2027-01-21",
+      "time": "14:30:00",
+      "venue": "Bord Gáis Energy Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917uXgf",
+      "image": "https://s1.ticketm.net/dam/a/e3e/7a55ca69-a349-4d7c-a827-43238b7b7e3e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Los Angeles Chargers V San Francisco 49ers, Inglewood, United States Of America, Thu 17 Dec. Image: Ticketmaster.",
+    "VOODOO JÜRGENS und die \"Ansa Panier\" LIVE 2026, Passau, Germany, Thu 17 Dec. Image: Ticketmaster.",
+    "Los Angeles Rams vs. Dallas Cowboys, Inglewood, United States Of America, Sun 20 Dec. Image: Ticketmaster.",
+    "& JULIET, Utrecht, Netherlands, Sat 9 Jan. Image: Ticketmaster.",
+    "Million Dollar Quartet, Dublin, Ireland, Thu 21 Jan. Image: Ticketmaster."
+  ]
+}
