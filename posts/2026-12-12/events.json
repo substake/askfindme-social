@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "G5vYZ_89RNJv9",
+      "name": "Monster Jam Freestyle Mania presented by Spin Master",
+      "url": "https://www.ticketmaster.com/monster-jam-freestyle-mania-presented-by-sacramento-california-01-24-2027/event/1C006505EF8E6057",
+      "date": "2027-01-24",
+      "time": "13:00:00",
+      "venue": "Golden 1 Center",
+      "city": "Sacramento",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ917GQff",
+      "image": "https://s1.ticketm.net/dam/a/611/b3aeaf38-e590-40e3-9fb3-413d6d88e611_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16vAZAk7s",
+      "name": "Dan & Phil: Hard Launch World Tour",
+      "url": "https://www.ticketmaster.de/event/dan--phil-hard-launch-world-tour-tickets/1140146131?language=en-us",
+      "date": "2027-01-21",
+      "time": "19:30:00",
+      "venue": "",
+      "city": "Cologne",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917fhh0",
+      "image": "https://s1.ticketm.net/dam/a/50e/1707fd75-7eb8-49a7-bb7c-3f726a46e50e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZ2qZ16vxpfavN",
+      "name": "Dead Poet Society",
+      "url": "https://www.ticketmaster.es/event/dead-poet-society-tickets/1896509063?language=en-us",
+      "date": "2027-01-24",
+      "time": "20:30:00",
+      "venue": "Sala Razzmatazz 2",
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917ozn0",
+      "image": "https://s1.ticketm.net/dam/a/409/e75b5ce4-1048-4ad0-92ba-c1bd78896409_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16vP7vFfI",
+      "name": "NHL: Ottawa Senators vs Chicago Blackhawks",
+      "url": "https://www.ticketmaster.de/event/nhl-ottawa-senators-vs-chicago-blackhawks-tickets/1944048528?language=en-us",
+      "date": "2026-12-20",
+      "time": "14:00:00",
+      "venue": "",
+      "city": "Düsseldorf",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Sports",
+      "attractionId": "K8vZ917h4P7",
+      "image": "https://s1.ticketm.net/dam/a/ec0/99d382cc-1d80-47e0-991b-d5d431cacec0_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "CDD Approval provided by Scott Wampold is attached to CMG-69514"
+    },
+    {
+      "id": "G5vHZ_axSbgv7",
+      "name": "aespa LIVE TOUR - SYNK : COMPLæXITY - Venue Premium Tickets",
+      "url": "https://www.ticketmaster.co.uk/aespa-live-tour-synk-complxity-venue-manchester-14-01-2027/event/1F006498B3635044",
+      "date": "2027-01-14",
+      "time": "18:00:00",
+      "venue": "AO Arena",
+      "city": "Manchester",
+      "countryCode": "GB",
+      "country": "Great Britain",
+      "category": "Music",
+      "attractionId": "K8vZ917QQn7",
+      "image": "https://s1.ticketm.net/dam/a/a6d/148c8f64-0e58-4410-ad35-7934f3a02a6d_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Monster Jam Freestyle Mania presented by Spin Master, Sacramento, United States Of America, Sun 24 Jan. Image: Ticketmaster.",
+    "Dan & Phil: Hard Launch World Tour, Cologne, Germany, Thu 21 Jan. Image: Ticketmaster.",
+    "Dead Poet Society, Barcelona, Spain, Sun 24 Jan. Image: Ticketmaster.",
+    "NHL: Ottawa Senators vs Chicago Blackhawks, Düsseldorf, Germany, Sun 20 Dec. Image: Ticketmaster.",
+    "aespa LIVE TOUR - SYNK : COMPLæXITY - Venue Premium Tickets, Manchester, Great Britain, Thu 14 Jan. Image: Ticketmaster."
+  ]
+}
