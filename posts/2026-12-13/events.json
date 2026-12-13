@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "LvZ18Qt4jbbv5NAkzVdD8",
+      "name": "Moritz Hohl - Musst du wissen",
+      "url": "https://www.universe.com/events/moritz-hohl-musst-du-wissen-tickets-3RHZ0F?ref=ticketmaster",
+      "date": "2026-12-19",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Munich",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917Ot6f",
+      "image": "https://s1.ticketm.net/dam/a/1c8/ada39252-ea20-454f-ada6-fccfd2acc1c8_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Moritz Hohl Tickets"
+    },
+    {
+      "id": "Z698xZ2qZ1kbAeZu8",
+      "name": "Azulmarino Baloncesto vs Inversus Gernika Bizkaia",
+      "url": "https://www.ticketmaster.es/event/azulmarino-baloncesto-vs-inversus-gernika-bizkaia-tickets/605080350?language=en-us",
+      "date": "2026-12-19",
+      "time": "19:00:00",
+      "venue": "Palau Municipal Esports Son Moix",
+      "city": "Palma de Mallorca",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Sports",
+      "attractionId": "K8vZ917hOU0",
+      "image": "https://s1.ticketm.net/dam/a/966/15ae474e-2702-49af-9961-8cc595132966_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QRuq4Sawn0lA3UAg",
+      "name": "Noche de Paz Hillsong Barcelona",
+      "url": "https://www.universe.com/events/noche-de-paz-hillsong-barcelona-tickets-7NWCB6?ref=ticketmaster",
+      "date": "2026-12-20",
+      "time": "19:30:00",
+      "venue": "Palau de Congressos de Catalunya",
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917x2i7",
+      "image": "https://images.universe.com/7fc5dbf9-cb17-49b8-a814-7a47486dbbc2/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G6GmgxXtC",
+      "name": "Two Door Cinema Club",
+      "url": "https://www.ticketmaster.ie/two-door-cinema-club-dublin-23-01-2027/event/180064CBB58BEA4E",
+      "date": "2027-01-23",
+      "time": "18:30:00",
+      "venue": "3Arena",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917GL50",
+      "image": "https://s1.ticketm.net/dam/a/267/e13017d0-1a9d-48bf-be9f-b05b4ced2267_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ1kuf4pvk",
+      "name": "The Nutcracker",
+      "url": "https://www.ticketmaster.nl/event/the-nutcracker-tickets/354556046?language=en-us",
+      "date": "2027-01-26",
+      "time": "20:00:00",
+      "venue": "Martiniplaza",
+      "city": "Groningen",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917138f",
+      "image": "https://s1.ticketm.net/dam/a/53e/18d9b3cc-e0ff-4ca6-a0c0-051a4a45d53e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Moritz Hohl - Musst du wissen, Munich, Germany, Sat 19 Dec. Image: Ticketmaster.",
+    "Azulmarino Baloncesto vs Inversus Gernika Bizkaia, Palma de Mallorca, Spain, Sat 19 Dec. Image: Ticketmaster.",
+    "Noche de Paz Hillsong Barcelona, Barcelona, Spain, Sun 20 Dec. Image: Ticketmaster.",
+    "Two Door Cinema Club, Dublin, Ireland, Sat 23 Jan. Image: Ticketmaster.",
+    "The Nutcracker, Groningen, Netherlands, Tue 26 Jan. Image: Ticketmaster."
+  ]
+}
