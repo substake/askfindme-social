@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZC2Z1kAgefC6",
+      "name": "DIKKA - Winterliche Weihnachten mit DIKKA",
+      "url": "https://www.ticketmaster.de/event/dikka-winterliche-weihnachten-mit-dikka-tickets/175094387?language=en-us",
+      "date": "2026-12-18",
+      "time": "17:00:00",
+      "venue": "bigBOX ALLGÄU",
+      "city": "Kempten",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917_Fgf",
+      "image": "https://s1.ticketm.net/dam/a/83f/4ce04854-6bb3-4e6d-aa3f-3a301d70e83f_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ16v4vvO-s",
+      "name": "WWE - ROAD TO ROYAL RUMBLE",
+      "url": "https://www.ticketmaster.nl/event/wwe-road-to-royal-rumble-tickets/1541060871?language=en-us",
+      "date": "2027-01-17",
+      "time": "19:30:00",
+      "venue": "Ziggo Dome",
+      "city": "Amsterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Sports",
+      "attractionId": "K8vZ91718zf",
+      "image": "https://s1.ticketm.net/dam/a/5eb/2fc5a18a-0763-4ac5-aa6b-ac9fc60335eb_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ1k7tbVxb",
+      "name": "Stephen Lynch",
+      "url": "https://www.ticketmaster.nl/event/stephen-lynch-tickets/129634898?language=en-us",
+      "date": "2027-01-26",
+      "time": "19:00:00",
+      "venue": "Melkweg",
+      "city": "Amsterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ9175KXf",
+      "image": "https://s1.ticketm.net/dam/a/176/4eff1891-deb4-45c8-925a-56763c5b4176_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZ2qZ1k4J0yOA",
+      "name": "MICO - IN:BETWEEN TOUR",
+      "url": "https://www.ticketmaster.es/event/mico-inbetween-tour-tickets/566939805?language=en-us",
+      "date": "2027-01-18",
+      "time": "20:30:00",
+      "venue": "Sala Razzmatazz 1",
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917hfqV",
+      "image": "https://s1.ticketm.net/dam/a/a6e/1d6c22b4-cc00-4424-a164-cae876780a6e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16vxkZz89",
+      "name": "Alba Berlin vs. Slavia Prag | Logen-Seat",
+      "url": "https://www.ticketmaster.de/event/alba-berlin-vs-slavia-prag-%7C-logen-seat-tickets/1886038417?language=en-us",
+      "date": "2026-12-22",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Sports",
+      "attractionId": "K8vZ917QmUf",
+      "image": "https://s1.ticketm.net/dam/a/ad9/6c84bf3c-560c-4652-bb53-c3a901cb2ad9_1782301_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "DIKKA - Winterliche Weihnachten mit DIKKA, Kempten, Germany, Fri 18 Dec. Image: Ticketmaster.",
+    "WWE - ROAD TO ROYAL RUMBLE, Amsterdam, Netherlands, Sun 17 Jan. Image: Ticketmaster.",
+    "Stephen Lynch, Amsterdam, Netherlands, Tue 26 Jan. Image: Ticketmaster.",
+    "MICO - IN:BETWEEN TOUR, Barcelona, Spain, Mon 18 Jan. Image: Ticketmaster.",
+    "Alba Berlin vs. Slavia Prag | Logen-Seat, Berlin, Germany, Tue 22 Dec. Image: Ticketmaster."
+  ]
+}
