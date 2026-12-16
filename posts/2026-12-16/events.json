@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZ2qZ1k_Kr6f0",
+      "name": "Muse - The Wow! Signal Europa Tour",
+      "url": "https://www.ticketmaster.es/event/muse-the-wow-signal-europa-tour-tickets/653787524?language=en-us",
+      "date": "2027-01-24",
+      "time": "21:00:00",
+      "venue": "Roig Arena",
+      "city": "Valencia",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ9175E5V",
+      "image": "https://s1.ticketm.net/dam/a/859/993be3f1-1847-44ee-8998-ad2aebcfc859_SOURCE",
+      "imageWidth": 2428,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16vjFjsab",
+      "name": "Trierer Weihnachtscircus - EISZEIT - CIRCUS ON ICE",
+      "url": "https://www.ticketmaster.de/event/trierer-weihnachtscircus-eiszeit-circus-on-ice-tickets/1708731258?language=en-us",
+      "date": "2026-12-22",
+      "time": "15:30:00",
+      "venue": "Messepark",
+      "city": "Trier",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917QBo7",
+      "image": "https://s1.ticketm.net/dam/a/680/b05ca420-7860-4f9e-8f19-b5af0a53d680_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QNf90GZCmOvG95vu",
+      "name": "99% SOLD: CLOSING PARTY // KALKBRENNER // SCHUMACHER // MAJOR RUSH",
+      "url": "https://www.universe.com/events/99-sold-closing-party-kalkbrenner-schumacher-major-rush-tickets-TMGWVZ?ref=ticketmaster",
+      "date": "2026-12-19",
+      "time": "22:00:00",
+      "venue": "KARREE",
+      "city": "Freiburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ9178NH7",
+      "image": "https://s1.ticketm.net/dam/a/603/d6c0c4f5-6cdf-428d-b3a3-048496d8c603_184931_RETINA_LANDSCAPE_16_9.jpg",
+      "imageWidth": 1136,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G6GcBTh21",
+      "name": "Black Veil Brides",
+      "url": "https://www.ticketmaster.ie/black-veil-brides-dublin-07-01-2027/event/180064CB7AFDB3CA",
+      "date": "2027-01-07",
+      "time": "19:00:00",
+      "venue": "3Olympia Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917GJC0",
+      "image": "https://s1.ticketm.net/dam/a/7b8/ff041d4d-5ca5-4aee-89a2-70f6be1fc7b8_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZ_fGkU-PF7G",
+      "name": "Whitechapel & Sylosis",
+      "url": "https://www.ticketmaster.ie/whitechapel-sylosis-dublin-26-01-2027/event/1800654DA194810C",
+      "date": "2027-01-26",
+      "time": "18:00:00",
+      "venue": "3Olympia Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917Gi3f",
+      "image": "https://s1.ticketm.net/dam/a/2ee/1ff73f00-a3b2-4c76-a72d-b5d23290c2ee_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Muse - The Wow! Signal Europa Tour, Valencia, Spain, Sun 24 Jan. Image: Ticketmaster.",
+    "Trierer Weihnachtscircus - EISZEIT - CIRCUS ON ICE, Trier, Germany, Tue 22 Dec. Image: Ticketmaster.",
+    "99% SOLD: CLOSING PARTY // KALKBRENNER // SCHUMACHER // MAJOR RUSH, Freiburg, Germany, Sat 19 Dec. Image: Ticketmaster.",
+    "Black Veil Brides, Dublin, Ireland, Thu 7 Jan. Image: Ticketmaster.",
+    "Whitechapel & Sylosis, Dublin, Ireland, Tue 26 Jan. Image: Ticketmaster."
+  ]
+}
