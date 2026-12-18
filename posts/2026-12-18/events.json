@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "17kZv0G6uCSNuuX",
+      "name": "The High Kings: Power to the People Tour",
+      "url": "https://www.ticketmaster.ie/the-high-kings-power-to-the-sligo-16-01-2027/event/180064D3B38CD37E",
+      "date": "2027-01-16",
+      "time": "20:00:00",
+      "venue": "Sligo Park Hotel ",
+      "city": "Sligo",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917Ko5f",
+      "image": "https://s1.ticketm.net/dam/a/01f/12947f38-09e6-4db7-b026-ba7aa1adf01f_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kfEFYG-",
+      "name": "Cirque du Soleil - OVO",
+      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-ovo-tickets/527230321?language=en-us",
+      "date": "2027-01-29",
+      "time": "16:00:00",
+      "venue": "Olympiahalle",
+      "city": "Munich",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917fapf",
+      "image": "https://s1.ticketm.net/dam/a/dd5/188d996a-b39d-4a01-a659-eb587e1afdd5_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ1k86Ab8e",
+      "name": "Nothing But Thieves - The Stray Dogs World Tour",
+      "url": "https://www.ticketmaster.nl/event/nothing-but-thieves-the-stray-dogs-world-tour-tickets/407158402?language=en-us",
+      "date": "2027-01-16",
+      "time": "20:00:00",
+      "venue": "Ziggo Dome",
+      "city": "Amsterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Music",
+      "attractionId": "K8vZ917oXa7",
+      "image": "https://s1.ticketm.net/dam/a/434/6c97c7ee-f145-4391-8509-a68733397434_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZbUGknqKH_5",
+      "name": "VNV Nation",
+      "url": "https://www.ticketmaster.ie/vnv-nation-limerick-city-30-01-2027/event/1800636A9D4FC64B",
+      "date": "2027-01-30",
+      "time": "20:00:00",
+      "venue": "Dolans Warehouse",
+      "city": "Limerick City",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ9171El0",
+      "image": "https://s1.ticketm.net/dam/a/4c3/e3081e7f-e1a4-4dc1-901c-ecdeddc794c3_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AUZk4xGkd_iGFr",
+      "name": "Paw Patrol Live! Heroes Unite",
+      "url": "https://www.ticketmaster.co.uk/paw-patrol-live-heroes-unite-glasgow-23-01-2027/event/36006562D9B0C21E",
+      "date": "2027-01-23",
+      "time": "13:30:00",
+      "venue": "SEC Armadillo",
+      "city": "Glasgow",
+      "countryCode": "GB",
+      "country": "Great Britain",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917bVxV",
+      "image": "https://s1.ticketm.net/dam/a/836/a1014292-993f-4064-9338-b5ad1be13836_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "The High Kings: Power to the People Tour, Sligo, Ireland, Sat 16 Jan. Image: Ticketmaster.",
+    "Cirque du Soleil - OVO, Munich, Germany, Fri 29 Jan. Image: Ticketmaster.",
+    "Nothing But Thieves - The Stray Dogs World Tour, Amsterdam, Netherlands, Sat 16 Jan. Image: Ticketmaster.",
+    "VNV Nation, Limerick City, Ireland, Sat 30 Jan. Image: Ticketmaster.",
+    "Paw Patrol Live! Heroes Unite, Glasgow, Great Britain, Sat 23 Jan. Image: Ticketmaster."
+  ]
+}
