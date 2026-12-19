@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "1AvOZ_fGkUGISpy",
+      "name": "Sylvan Esso",
+      "url": "https://www.ticketmaster.ie/sylvan-esso-dublin-26-01-2027/event/1800654D8CA335B9",
+      "date": "2027-01-26",
+      "time": "19:00:00",
+      "venue": "National Stadium",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917ofYf",
+      "image": "https://s1.ticketm.net/dam/a/81d/f00468a0-42f6-4558-8d9c-828660e4881d_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Sylvan Esso Tickets"
+    },
+    {
+      "id": "LvZ18Q0cS3g25Aa64ZksA",
+      "name": "Tablao Flamenco Las Tablas",
+      "url": "https://www.universe.com/events/tablao-flamenco-las-tablas-tickets-H5F34L?ref=ticketmaster",
+      "date": "2026-12-23",
+      "time": "19:00:00",
+      "venue": "Tablao Flamenco Las Tablas",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917OWjV",
+      "image": "https://images.universe.com/b727c205-999b-4dfd-9ed8-1c9f1d0dfe2d/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G652492QT",
+      "name": "Jarlath Regan: Craic Pot",
+      "url": "https://www.ticketmaster.ie/jarlath-regan-craic-pot-dublin-30-01-2027/event/180064B3D55CF6BF",
+      "date": "2027-01-30",
+      "time": "19:00:00",
+      "venue": "3Olympia Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917GfIV",
+      "image": "https://s1.ticketm.net/dam/a/bc9/b44e9786-6611-4c1f-82c5-fb95b7799bc9_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vvG17Z_CMAp9RD",
+      "name": "Boston Bruins vs. Edmonton Oilers",
+      "url": "https://www.ticketmaster.com/boston-bruins-vs-edmonton-oilers-boston-massachusetts-12-30-2026/event/010064EDC5597BFB",
+      "date": "2026-12-30",
+      "time": "19:30:00",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o27",
+      "image": "https://s1.ticketm.net/dam/a/75f/81bce5f8-fcec-43c1-8de0-9703096d075f_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QRjip10zUvBXHcIq",
+      "name": "El Monólogo de los 80s y 90s - ¡Rie y canta!",
+      "url": "https://www.universe.com/events/el-monologo-de-los-80s-y-90s-rie-y-canta-tickets-HXBDQP?ref=ticketmaster",
+      "date": "2026-12-26",
+      "time": "20:00:00",
+      "venue": "Palacio de la Prensa",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917x2x0",
+      "image": "https://images.universe.com/56fe5f64-a6cd-4c7a-8082-7275541726b4/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Sylvan Esso, Dublin, Ireland, Tue 26 Jan. Image: Ticketmaster.",
+    "Tablao Flamenco Las Tablas, Madrid, Spain, Wed 23 Dec. Image: Ticketmaster.",
+    "Jarlath Regan: Craic Pot, Dublin, Ireland, Sat 30 Jan. Image: Ticketmaster.",
+    "Boston Bruins vs. Edmonton Oilers, Boston, United States Of America, Wed 30 Dec. Image: Ticketmaster.",
+    "El Monólogo de los 80s y 90s - ¡Rie y canta!, Madrid, Spain, Sat 26 Dec. Image: Ticketmaster."
+  ]
+}
