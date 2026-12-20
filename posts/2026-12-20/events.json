@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "1AvjZ_kGkSdIGC0",
+      "name": "Las Vegas Raiders vs. Tennessee Titans",
+      "url": "https://www.ticketmaster.com/las-vegas-raiders-vs-tennessee-titans-las-vegas-nevada-12-27-2026/event/1700646CC3A0C3A4",
+      "date": "2026-12-27",
+      "time": "13:05:00",
+      "venue": "Allegiant Stadium",
+      "city": "Las Vegas",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171oVV",
+      "image": "https://s1.ticketm.net/dam/a/608/ad100b89-b729-4822-8165-5b626c21a608_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vv177Z_8GkwKUtkU",
+      "name": "Boston Celtics vs. Houston Rockets",
+      "url": "https://www.ticketmaster.com/boston-celtics-vs-houston-rockets-boston-massachusetts-01-11-2027/event/0100650C93DA91B6",
+      "date": "2027-01-11",
+      "time": "19:30:00",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ91718Xf",
+      "image": "https://s1.ticketm.net/dam/a/158/e8147ef7-aaf2-4be3-be49-815e08d32158_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1FuYvPjo16Z75d1e",
+      "name": "A Boogie Wit Da Hoodie - Venue Premium Tickets",
+      "url": "https://www.ticketmaster.co.uk/a-boogie-wit-da-hoodie-venue-london-02-02-2027/event/370065711287A291",
+      "date": "2027-02-02",
+      "time": "18:30:00",
+      "venue": "OVO Arena Wembley",
+      "city": "London",
+      "countryCode": "GB",
+      "country": "Great Britain",
+      "category": "Music",
+      "attractionId": "K8vZ9174hA7",
+      "image": "https://s1.ticketm.net/dam/a/c76/d16d23e5-88d8-46a9-acc6-4418f3ac3c76_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18Qc_hH_ko59Bf6dS8",
+      "name": "MAGIA",
+      "url": "https://www.universe.com/events/magia-tickets-WCQ3GN?ref=ticketmaster",
+      "date": "2026-12-26",
+      "time": "19:00:00",
+      "venue": "La Casa de la Magia Emilio Ponce",
+      "city": "Castellón de la Plana",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917Or80",
+      "image": "https://images.universe.com/61b9f37d-a84b-45ea-b6f1-77e16c7fcce5/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1kkZv0u9GA5VSvY",
+      "name": "Take It To the Limit - a Celebration of the Eagles",
+      "url": "https://www.ticketmaster.ie/take-it-to-the-limit-a-co-kerry-15-01-2027/event/180064357BD33070",
+      "date": "2027-01-15",
+      "time": "19:30:00",
+      "venue": "Gleneagle Arena",
+      "city": "Co. Kerry",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ91793d0",
+      "image": "https://s1.ticketm.net/dam/a/657/8979a4f4-02b6-4ac9-876d-063baac7d657_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Las Vegas Raiders vs. Tennessee Titans, Las Vegas, United States Of America, Sun 27 Dec. Image: Ticketmaster.",
+    "Boston Celtics vs. Houston Rockets, Boston, United States Of America, Mon 11 Jan. Image: Ticketmaster.",
+    "A Boogie Wit Da Hoodie - Venue Premium Tickets, London, Great Britain, Tue 2 Feb. Image: Ticketmaster.",
+    "MAGIA, Castellón de la Plana, Spain, Sat 26 Dec. Image: Ticketmaster.",
+    "Take It To the Limit - a Celebration of the Eagles, Co. Kerry, Ireland, Fri 15 Jan. Image: Ticketmaster."
+  ]
+}
