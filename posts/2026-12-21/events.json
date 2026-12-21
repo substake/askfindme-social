@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZC2Z1k4Y7Eak",
+      "name": "Unlimited Wrestling IceBreaker 2026",
+      "url": "https://www.ticketmaster.de/event/unlimited-wrestling-icebreaker-2026-tickets/570127246?language=en-us",
+      "date": "2026-12-29",
+      "time": "19:00:00",
+      "venue": "",
+      "city": "Braunschweig",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Sports",
+      "attractionId": "K8vZ917Lajf",
+      "image": "https://s1.ticketm.net/dam/e/374/19aca4f4-42f0-4750-81ac-cf744cc14374_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vv17fZ_8GkSA4Ioh",
+      "name": "Indiana Pacers vs. Phoenix Suns",
+      "url": "https://www.ticketmaster.com/indiana-pacers-vs-phoenix-suns-indianapolis-indiana-01-15-2027/event/0500650CC556845B",
+      "date": "2027-01-15",
+      "time": "19:00:00",
+      "venue": "Gainbridge Fieldhouse",
+      "city": "Indianapolis",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o1f",
+      "image": "https://s1.ticketm.net/dam/a/2e4/68baa9a2-339a-467b-9db4-516afb4d52e4_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vv178Z_8GkDIwewb",
+      "name": "Chicago Bulls vs. Boston Celtics",
+      "url": "https://www.ticketmaster.com/chicago-bulls-vs-boston-celtics-chicago-illinois-12-30-2026/event/0400650EE8C82C98",
+      "date": "2026-12-30",
+      "time": "19:00:00",
+      "venue": "United Center",
+      "city": "Chicago",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ91718X0",
+      "image": "https://s1.ticketm.net/dam/a/172/074c3535-bfcf-49e2-a0f9-03d947862172_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QxvuVo9UUOvGfeJR",
+      "name": "Knife, Sacred Steel & Catbreath",
+      "url": "https://www.universe.com/events/knife-sacred-steel-catbreath-tickets-R3QF9K?ref=ticketmaster",
+      "date": "2026-12-29",
+      "time": "19:00:00",
+      "venue": "Zauberberg",
+      "city": "Passau",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917LeP7",
+      "image": "https://s1.ticketm.net/dam/a/e0c/0c2b4db9-de70-4095-8b1c-efb4cb27fe0c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AbZkffGkd_PP6A",
+      "name": "Holly Humberstone",
+      "url": "https://www.ticketmaster.ie/holly-humberstone-dublin-20-01-2027/event/18006514D99651C5",
+      "date": "2027-01-20",
+      "time": "19:00:00",
+      "venue": "3Olympia Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917bb97",
+      "image": "https://s1.ticketm.net/dam/a/e28/72eff4c8-222f-4c52-adb4-f43dbd385e28_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Unlimited Wrestling IceBreaker 2026, Braunschweig, Germany, Tue 29 Dec. Image: Ticketmaster.",
+    "Indiana Pacers vs. Phoenix Suns, Indianapolis, United States Of America, Fri 15 Jan. Image: Ticketmaster.",
+    "Chicago Bulls vs. Boston Celtics, Chicago, United States Of America, Wed 30 Dec. Image: Ticketmaster.",
+    "Knife, Sacred Steel & Catbreath, Passau, Germany, Tue 29 Dec. Image: Ticketmaster.",
+    "Holly Humberstone, Dublin, Ireland, Wed 20 Jan. Image: Ticketmaster."
+  ]
+}
