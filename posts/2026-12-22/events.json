@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "1AbZkfyGkeglqng",
+      "name": "Anthony Gomes",
+      "url": "https://www.ticketmaster.ie/anthony-gomes-dublin-22-01-2027/event/18006539B5ADDAB5",
+      "date": "2027-01-22",
+      "time": "19:00:00",
+      "venue": "The Academy",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ9175zT7",
+      "image": "https://s1.ticketm.net/dam/a/c7c/a5850082-2957-4070-b09b-e17a97333c7c_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZ_oGkWBkwut",
+      "name": "Los Bitchos & Friends",
+      "url": "https://www.ticketmaster.ie/los-bitchos-friends-dublin-01-02-2027/event/1800651F7A1B2369",
+      "date": "2027-02-01",
+      "time": "19:00:00",
+      "venue": "Opium",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917b0Z0",
+      "image": "https://s1.ticketm.net/dam/a/326/5a621d96-3fcc-4418-838a-f4e7b99ba326_SOURCE",
+      "imageWidth": 2510,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17GZv0G62RAufcF",
+      "name": "Brooklyn Nets v. New York Knicks",
+      "url": "https://www.ticketmaster.com/brooklyn-nets-v-new-york-knicks-brooklyn-new-york-02-01-2027/event/300064FBC5354B48",
+      "date": "2027-02-01",
+      "time": "19:30:00",
+      "venue": "Barclays Center",
+      "city": "Brooklyn",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o5f",
+      "image": "https://s1.ticketm.net/dam/a/593/de5707a0-fc3b-4ad8-bdfc-4f880b488593_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZ2qZ1kogPA8I",
+      "name": "BRESH Party",
+      "url": "https://www.ticketmaster.es/event/bresh-party-tickets/475945428?language=en-us",
+      "date": "2026-12-26",
+      "time": "",
+      "venue": "Live Las Ventas",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917h7Z7",
+      "image": "https://s1.ticketm.net/dam/e/bd1/d6644ed1-7f53-4aef-9035-47904688fbd1_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1A9ZkfoGkdZPYmT",
+      "name": "Eagles - Suite Reservation",
+      "url": "https://www.gofevo.com/event/EaglesSphere012327",
+      "date": "2027-01-23",
+      "time": "20:30:00",
+      "venue": "Sphere",
+      "city": "Las Vegas",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Music",
+      "attractionId": "K8vZ9171ob7",
+      "image": "https://s1.ticketm.net/dam/a/531/e32ef1da-b869-442c-9357-428baa6f0531_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Anthony Gomes, Dublin, Ireland, Fri 22 Jan. Image: Ticketmaster.",
+    "Los Bitchos & Friends, Dublin, Ireland, Mon 1 Feb. Image: Ticketmaster.",
+    "Brooklyn Nets v. New York Knicks, Brooklyn, United States Of America, Mon 1 Feb. Image: Ticketmaster.",
+    "BRESH Party, Madrid, Spain, Sat 26 Dec. Image: Ticketmaster.",
+    "Eagles - Suite Reservation, Las Vegas, United States Of America, Sat 23 Jan. Image: Ticketmaster."
+  ]
+}
