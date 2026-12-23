@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZ2qZ16vJde6bw",
+      "name": "TINI",
+      "url": "https://www.ticketmaster.es/event/tini-tickets/1983087632?language=en-us",
+      "date": "2027-01-23",
+      "time": "20:00:00",
+      "venue": "Palau Sant Jordi",
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917hZkV",
+      "image": "https://s1.ticketm.net/dam/a/98e/7d38d6a1-664e-411b-9699-9f3adc1ac98e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1k7Ovzv0",
+      "name": "She Wants Revenge - Europe 2027",
+      "url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/120078064?language=en-us",
+      "date": "2027-02-01",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ9175M57",
+      "image": "https://s1.ticketm.net/dam/a/844/731411f4-f480-4ee4-b21b-610dc4a63844_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "She Wants Revenge"
+    },
+    {
+      "id": "Z698xZbpZ1kfyo6vs",
+      "name": "Basement",
+      "url": "https://www.ticketmaster.nl/event/basement-tickets/539447071?language=en-us",
+      "date": "2027-02-02",
+      "time": "19:00:00",
+      "venue": "Melkweg",
+      "city": "Amsterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Music",
+      "attractionId": "K8vZ91735MV",
+      "image": "https://s1.ticketm.net/dam/a/9a1/5b8076e9-6189-4513-bf49-10f72e73c9a1_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AbZkfYGkdduw93",
+      "name": "An Evening With... Josh Ritter",
+      "url": "https://www.ticketmaster.ie/an-evening-with-josh-ritter-dublin-05-02-2027/event/18006530C33725D2",
+      "date": "2027-02-05",
+      "time": "20:00:00",
+      "venue": "Vicar Street",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ9171LC7",
+      "image": "https://s1.ticketm.net/dam/a/760/eb4c032a-d3e4-4a6f-9c2e-e8c617824760_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZ_FGkBmO2ST",
+      "name": "Five Finger Death Punch + Lamb of God + Bleed From Within",
+      "url": "https://www.ticketmaster.ie/five-finger-death-punch-lamb-of-dublin-19-01-2027/event/1800648EAE80FCFF",
+      "date": "2027-01-19",
+      "time": "18:00:00",
+      "venue": "3Arena",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917GCJ7",
+      "image": "https://s1.ticketm.net/dam/a/253/b53fa94f-d21a-4b07-8822-7e00b6142253_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "TINI, Barcelona, Spain, Sat 23 Jan. Image: Ticketmaster.",
+    "She Wants Revenge - Europe 2027, Berlin, Germany, Mon 1 Feb. Image: Ticketmaster.",
+    "Basement, Amsterdam, Netherlands, Tue 2 Feb. Image: Ticketmaster.",
+    "An Evening With... Josh Ritter, Dublin, Ireland, Fri 5 Feb. Image: Ticketmaster.",
+    "Five Finger Death Punch + Lamb of God + Bleed From Within, Dublin, Ireland, Tue 19 Jan. Image: Ticketmaster."
+  ]
+}
