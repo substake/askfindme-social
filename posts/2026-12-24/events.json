@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "1AbZkfUGkd8rRFT",
+      "name": "WWE Monday Night RAW - Premium Priced Seats",
+      "url": "https://www.ticketmaster.ie/wwe-monday-night-raw-premium-priced-dublin-25-01-2027/event/18006536D07AF23F",
+      "date": "2027-01-25",
+      "time": "18:00:00",
+      "venue": "3Arena",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Sports",
+      "attractionId": "K8vZ917GLnV",
+      "image": "https://s1.ticketm.net/dam/a/711/20d2a937-e97d-4b1b-aca6-015a67663711_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QYvwiC-BO-vkP19X",
+      "name": "Bash Comedy auf St. Pauli",
+      "url": "https://www.universe.com/events/bash-comedy-auf-st-pauli-tickets-KR84FP?ref=ticketmaster",
+      "date": "2027-01-02",
+      "time": "19:00:00",
+      "venue": "STAGE 15",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917GtvV",
+      "image": "https://s1.ticketm.net/dam/a/170/eba0b94f-b5de-45ec-9771-32d7b4117170_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "G5diZ_2ksy03Z",
+      "name": "New York Rangers vs. Philadelphia Flyers",
+      "url": "https://www.ticketmaster.com/new-york-rangers-vs-philadelphia-flyers-new-york-new-york-01-19-2027/event/3B0064F1B1E64480",
+      "date": "2027-01-19",
+      "time": "19:00:00",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o87",
+      "image": "https://s1.ticketm.net/dam/a/ea0/6f2e2a07-db6a-4f14-85ed-ee9ec4970ea0_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16vCkx9Po",
+      "name": "Cirque du Soleil ALIZÉ",
+      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1386897951?language=en-us",
+      "date": "2026-12-27",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917bNRV",
+      "image": "https://s1.ticketm.net/dam/a/90f/9755f60d-6af7-4fab-a196-9e4e5adc390f_SOURCE",
+      "imageWidth": 2500,
+      "imageCredit": "Cirque du Soleil Alize Tickets"
+    },
+    {
+      "id": "1AbZkfoGkd8Je3r",
+      "name": "Emeli Sande",
+      "url": "https://www.ticketmaster.ie/emeli-sande-dublin-02-02-2027/event/18006511D098249E",
+      "date": "2027-02-02",
+      "time": "19:00:00",
+      "venue": "3Olympia Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917CUKV",
+      "image": "https://s1.ticketm.net/dam/a/b00/e324dc1f-f61a-4074-bb46-a3dde63e1b00_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "WWE Monday Night RAW - Premium Priced Seats, Dublin, Ireland, Mon 25 Jan. Image: Ticketmaster.",
+    "Bash Comedy auf St. Pauli, Hamburg, Germany, Sat 2 Jan. Image: Ticketmaster.",
+    "New York Rangers vs. Philadelphia Flyers, New York, United States Of America, Tue 19 Jan. Image: Ticketmaster.",
+    "Cirque du Soleil ALIZÉ, Berlin, Germany, Sun 27 Dec. Image: Ticketmaster.",
+    "Emeli Sande, Dublin, Ireland, Tue 2 Feb. Image: Ticketmaster."
+  ]
+}
