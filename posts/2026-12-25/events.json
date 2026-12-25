@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "LvZ18QRYmwDrPK1eaIVWg",
+      "name": "Nina Hepburn pres. VOIX | New Year Day Party | 01.01.2027 | Grüner Jäger",
+      "url": "https://www.universe.com/events/nina-hepburn-pres-voix-new-year-day-party-01-01-2027-gruner-jager-tickets-T8B72D?ref=ticketmaster",
+      "date": "2027-01-01",
+      "time": "18:00:00",
+      "venue": "",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917x4i7",
+      "image": "https://s1.ticketm.net/dam/a/76c/c28f0c81-9871-487e-abb1-4b3c1190176c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Sarah Wild Live"
+    },
+    {
+      "id": "17kZv0G6CQ0Q-Lu",
+      "name": "Slow Pulp",
+      "url": "https://www.ticketmaster.ie/slow-pulp-dublin-31-01-2027/event/180064E6A46A17CD",
+      "date": "2027-01-31",
+      "time": "19:00:00",
+      "venue": "The Button Factory",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917bK5V",
+      "image": "https://s1.ticketm.net/dam/a/6c0/32dd22da-0af2-4cbe-bb24-d56d5cb1c6c0_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Approval for fuzzy image is in CMG-97872"
+    },
+    {
+      "id": "1AbZkfAGkd6DPJ3",
+      "name": "Haken",
+      "url": "https://www.ticketmaster.ie/haken-dublin-02-02-2027/event/18006505C7EE5992",
+      "date": "2027-02-02",
+      "time": "19:00:00",
+      "venue": "The Academy",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ9172S50",
+      "image": "https://s1.ticketm.net/dam/a/a38/3715e309-abc0-42f7-86a4-2676b58ffa38_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QIDVl_Prxoa3ScUO",
+      "name": "Chaos Comedy Club | Köln",
+      "url": "https://www.universe.com/events/chaos-comedy-club-koln-tickets-GH8RXS?ref=ticketmaster",
+      "date": "2027-01-02",
+      "time": "19:00:00",
+      "venue": "Goldfinger Club Köln",
+      "city": "Cologne",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917qkxV",
+      "image": "https://s1.ticketm.net/dam/a/eb7/b4a55232-2d52-485a-a0e0-99cd5055deb7_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Chaos Comedy Club Tickets"
+    },
+    {
+      "id": "G5vYZ_unXu9sF",
+      "name": "Sacramento Kings vs. Phoenix Suns",
+      "url": "https://www.ticketmaster.com/sacramento-kings-vs-phoenix-suns-sacramento-california-02-06-2027/event/1C0064DABE357C48",
+      "date": "2027-02-06",
+      "time": "19:00:00",
+      "venue": "Golden 1 Center",
+      "city": "Sacramento",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o50",
+      "image": "https://s1.ticketm.net/dam/a/022/6fdae8b5-6fa8-4793-8829-edef2a77a022_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Nina Hepburn pres. VOIX | New Year Day Party | 01.01.2027 | Grüner Jäger, Hamburg, Germany, Fri 1 Jan. Image: Ticketmaster.",
+    "Slow Pulp, Dublin, Ireland, Sun 31 Jan. Image: Ticketmaster.",
+    "Haken, Dublin, Ireland, Tue 2 Feb. Image: Ticketmaster.",
+    "Chaos Comedy Club | Köln, Cologne, Germany, Sat 2 Jan. Image: Ticketmaster.",
+    "Sacramento Kings vs. Phoenix Suns, Sacramento, United States Of America, Sat 6 Feb. Image: Ticketmaster."
+  ]
+}
