@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZC2Z16vj8eFus",
+      "name": "Night Lovell - My Blood As The Ink Tour",
+      "url": "https://www.ticketmaster.de/event/night-lovell-my-blood-as-the-ink-tour-tickets/1710088371?language=en-us",
+      "date": "2027-02-09",
+      "time": "21:00:00",
+      "venue": "",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917fKr0",
+      "image": "https://s1.ticketm.net/dam/a/7d8/1e6220d0-1108-4330-b3aa-4940d92067d8_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "vvG1FZ_2x-bKAT",
+      "name": "Monster Jam",
+      "url": "https://www.ticketmaster.com/monster-jam-newark-new-jersey-01-30-2027/event/020064F8A161317F",
+      "date": "2027-01-30",
+      "time": "12:00:00",
+      "venue": "Prudential Center",
+      "city": "Newark",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ917uyff",
+      "image": "https://s1.ticketm.net/dam/a/648/bee96ceb-7d32-4b5d-bb15-6a8615501648_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16v164J-K",
+      "name": "RAZORS + KOMMANDO MARLIES + tba",
+      "url": "https://www.ticketmaster.de/event/razors--kommando-marlies--tba-tickets/1287566853?language=en-us",
+      "date": "2026-12-30",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ9172CL7",
+      "image": "https://s1.ticketm.net/dam/a/a13/5669574b-514f-4815-bec1-4441b3010a13_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AbZkf-GkdaTGI0",
+      "name": "Luann de Lesseps",
+      "url": "https://www.ticketmaster.ie/luann-de-lesseps-cork-03-02-2027/event/18006521C9FCCA24",
+      "date": "2027-02-03",
+      "time": "19:00:00",
+      "venue": "Cork Opera House",
+      "city": "Cork",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ9179Cyf",
+      "image": "https://s1.ticketm.net/dam/a/65e/86acb88f-4f3b-417d-b679-f02e1dc5e65e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "G5vYZ_k28cVfS",
+      "name": "San Francisco 49ers vs. Philadelphia Eagles - Kyle Juszczyk Bobblehead",
+      "url": "https://www.ticketmaster.com/san-francisco-49ers-vs-philadelphia-eagles-santa-clara-california-01-03-2027/event/1C006463D0B74533",
+      "date": "2027-01-03",
+      "time": "13:25:00",
+      "venue": "Levi's® Stadium",
+      "city": "Santa Clara",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171oMV",
+      "image": "https://s1.ticketm.net/dam/a/b7d/d7460515-712c-4e09-b404-69c1b86e7b7d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageWidth": 2048,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Night Lovell - My Blood As The Ink Tour, Hamburg, Germany, Tue 9 Feb. Image: Ticketmaster.",
+    "Monster Jam, Newark, United States Of America, Sat 30 Jan. Image: Ticketmaster.",
+    "RAZORS + KOMMANDO MARLIES + tba, Hamburg, Germany, Wed 30 Dec. Image: Ticketmaster.",
+    "Luann de Lesseps, Cork, Ireland, Wed 3 Feb. Image: Ticketmaster.",
+    "San Francisco 49ers vs. Philadelphia Eagles - Kyle Juszczyk Bobblehead, Santa Clara, United States Of America, Sun 3 Jan. Image: Ticketmaster."
+  ]
+}
