@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZC2Z1k0x7dFF",
+      "name": "SiM - Hooman After All World Tour",
+      "url": "https://www.ticketmaster.de/event/sim-hooman-after-all-world-tour-tickets/922103208?language=en-us",
+      "date": "2027-02-04",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917Q067",
+      "image": "https://s1.ticketm.net/dam/a/7b6/0528adae-2345-47f9-832a-178405b2d7b6_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZ2qZ16vqUuz7t",
+      "name": "Mon Laferte",
+      "url": "https://www.ticketmaster.es/event/mon-laferte-tickets/1776378129?language=en-us",
+      "date": "2027-01-13",
+      "time": "21:00:00",
+      "venue": "Movistar Arena",
+      "city": "Madrid",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917Kit0",
+      "image": "https://s1.ticketm.net/dam/a/032/a2e58c5e-305c-46c4-ac98-a31027937032_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZ_bGkD8VgLR",
+      "name": "Under20 Six Nations - Ireland V England",
+      "url": "https://www.ticketmaster.ie/under20-six-nations-ireland-v-england-tramore-rd-cork-05-02-2027/event/1800658ED0D357EF",
+      "date": "2027-02-05",
+      "time": "18:10:00",
+      "venue": "Virgin Media Park",
+      "city": "Tramore Rd Cork",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Sports",
+      "attractionId": "K8vZ9175B7V",
+      "image": "https://s1.ticketm.net/dam/a/99d/fd4b71dc-688a-494c-b3bd-8760b1f9b99d_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AbZkfsGkePOlbE",
+      "name": "José González",
+      "url": "https://www.ticketmaster.ie/jose-gonzalez-dublin-26-01-2027/event/18006531A582B627",
+      "date": "2027-01-26",
+      "time": "20:00:00",
+      "venue": "Vicar Street",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ9175Yn7",
+      "image": "https://s1.ticketm.net/dam/a/f4f/c00e5b01-db63-452e-9c01-21ab1bc65f4f_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kJo_U78",
+      "name": "Lauren Sanderson - Come Say Sum Tour EU/UK 2027",
+      "url": "https://www.ticketmaster.de/event/lauren-sanderson-come-say-sum-tour-eu-uk-2027-tickets/991676110?language=en-us",
+      "date": "2027-02-09",
+      "time": "20:00:00",
+      "venue": "",
+      "city": "Cologne",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ9179FZ7",
+      "image": "https://s1.ticketm.net/dam/a/546/083ba4c2-56ae-43be-9d71-7dd85c25c546_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "SiM - Hooman After All World Tour, Berlin, Germany, Thu 4 Feb. Image: Ticketmaster.",
+    "Mon Laferte, Madrid, Spain, Wed 13 Jan. Image: Ticketmaster.",
+    "Under20 Six Nations - Ireland V England, Tramore Rd Cork, Ireland, Fri 5 Feb. Image: Ticketmaster.",
+    "José González, Dublin, Ireland, Tue 26 Jan. Image: Ticketmaster.",
+    "Lauren Sanderson - Come Say Sum Tour EU/UK 2027, Cologne, Germany, Tue 9 Feb. Image: Ticketmaster."
+  ]
+}
