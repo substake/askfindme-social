@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZbpZ1AAoVAp",
+      "name": "Dirty Honey",
+      "url": "https://www.ticketmaster.nl/event/dirty-honey-tickets/5474156?language=en-us",
+      "date": "2027-02-05",
+      "time": "19:30:00",
+      "venue": "Melkweg",
+      "city": "Amsterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Music",
+      "attractionId": "K8vZ9179_k0",
+      "image": "https://s1.ticketm.net/dam/a/4a3/7537c25d-7e77-476c-ae87-76f2514074a3_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G6Cr1YGBg",
+      "name": "Knox's Midwest Best Tour",
+      "url": "https://www.ticketmaster.ie/knoxs-midwest-best-tour-dublin-07-02-2027/event/180064E78AC0CEB5",
+      "date": "2027-02-07",
+      "time": "19:30:00",
+      "venue": "The Button Factory",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917QDc0",
+      "image": "https://s1.ticketm.net/dam/a/3b8/68508f11-f20d-4ac5-8053-4fa37f6563b8_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1abZkpv-bqJZeGA",
+      "name": "John Mulaney: Mister Whatever Netflix Special Taping",
+      "url": "https://www.ticketmaster.ie/john-mulaney-mister-whatever-netflix-special-dublin-11-02-2027/event/18006581858766B4",
+      "date": "2027-02-11",
+      "time": "19:00:00",
+      "venue": "3Olympia Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917CjDV",
+      "image": "https://s1.ticketm.net/dam/a/b30/ccd9ebe2-c301-4487-bbe4-5bd6be744b30_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kpKaS38",
+      "name": "Shen Yun 2027 | Box seat in the Ticketmaster Suite",
+      "url": "https://www.ticketmaster.de/event/shen-yun-2027-%7C-box-seat-in-the-ticketmaster-suite-tickets/593273490?language=en-us",
+      "date": "2027-02-05",
+      "time": "19:30:00",
+      "venue": "Barclays Arena",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917G_3V",
+      "image": "https://s1.ticketm.net/dam/a/5ca/73824e0f-bfd1-4362-a343-4a5b793085ca_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QxLASB8l9YZ0svsQ",
+      "name": "TY FREEMAN",
+      "url": "https://www.universe.com/events/ty-freeman-tickets-5D06VF?ref=ticketmaster",
+      "date": "2027-01-06",
+      "time": "19:00:00",
+      "venue": "Ponyhof Club",
+      "city": "Frankfurt am Main",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917OthV",
+      "image": "https://s1.ticketm.net/dam/a/ea1/cb7a7200-2301-48cc-80ee-bbbb1cdcdea1_SOURCE",
+      "imageWidth": 2048,
+      "imageCredit": "Ty Freeman Tickets"
+    }
+  ],
+  "altTexts": [
+    "Dirty Honey, Amsterdam, Netherlands, Fri 5 Feb. Image: Ticketmaster.",
+    "Knox's Midwest Best Tour, Dublin, Ireland, Sun 7 Feb. Image: Ticketmaster.",
+    "John Mulaney: Mister Whatever Netflix Special Taping, Dublin, Ireland, Thu 11 Feb. Image: Ticketmaster.",
+    "Shen Yun 2027 | Box seat in the Ticketmaster Suite, Hamburg, Germany, Fri 5 Feb. Image: Ticketmaster.",
+    "TY FREEMAN, Frankfurt am Main, Germany, Wed 6 Jan. Image: Ticketmaster."
+  ]
+}
