@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "1AvOZ_oGkwRsjtG",
+      "name": "Kate Nash",
+      "url": "https://www.ticketmaster.ie/kate-nash-limerick-city-10-02-2027/event/1800651CAFC5CA4C",
+      "date": "2027-02-10",
+      "time": "20:00:00",
+      "venue": "Dolans Warehouse",
+      "city": "Limerick City",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917Gvy7",
+      "image": "https://s1.ticketm.net/dam/a/f97/a8028dab-95b8-4cbd-a8be-4681ae842f97_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16vPMvwas",
+      "name": "One Vision of Queen feat. Marc Martel | Box seat",
+      "url": "https://www.ticketmaster.de/event/one-vision-of-queen-feat-marc-martel-%7C-box-seat-tickets/1977072271?language=en-us",
+      "date": "2027-02-07",
+      "time": "19:00:00",
+      "venue": "Barclays Arena",
+      "city": "Hamburg",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917b6s7",
+      "image": "https://s1.ticketm.net/dam/a/bc0/000bf53e-a3ae-4271-b001-d8e4855c2bc0_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZbpZ1kGF0dba",
+      "name": "De Notenkraker",
+      "url": "https://www.ticketmaster.nl/event/de-notenkraker-tickets/308903609?language=en-us",
+      "date": "2027-01-23",
+      "time": "15:00:00",
+      "venue": "RAI Theater",
+      "city": "Amsterdam",
+      "countryCode": "NL",
+      "country": "Netherlands",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917138f",
+      "image": "https://s1.ticketm.net/dam/a/53e/18d9b3cc-e0ff-4ca6-a0c0-051a4a45d53e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kp60f_k",
+      "name": "Roosevelt - One Night Only",
+      "url": "https://www.ticketmaster.de/event/roosevelt-one-night-only-tickets/587914646?language=en-us",
+      "date": "2027-01-13",
+      "time": "20:30:00",
+      "venue": "Kantine am Berghain",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Music",
+      "attractionId": "K8vZ917oAqf",
+      "image": "https://s1.ticketm.net/dam/a/162/caf7fb2d-fb4d-4127-8020-3279f0b48162_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AvOZ_9GknekVbq",
+      "name": "Jack Whitehall - Bad Influence",
+      "url": "https://www.ticketmaster.ie/jack-whitehall-bad-influence-dublin-09-02-2027/event/1800657A821B461D",
+      "date": "2027-02-09",
+      "time": "21:30:00",
+      "venue": "Vicar Street",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917uy97",
+      "image": "https://s1.ticketm.net/dam/a/762/da318f65-953d-4250-a1d6-ec3b9a6ff762_SOURCE",
+      "imageWidth": 3840,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Kate Nash, Limerick City, Ireland, Wed 10 Feb. Image: Ticketmaster.",
+    "One Vision of Queen feat. Marc Martel | Box seat, Hamburg, Germany, Sun 7 Feb. Image: Ticketmaster.",
+    "De Notenkraker, Amsterdam, Netherlands, Sat 23 Jan. Image: Ticketmaster.",
+    "Roosevelt - One Night Only, Berlin, Germany, Wed 13 Jan. Image: Ticketmaster.",
+    "Jack Whitehall - Bad Influence, Dublin, Ireland, Tue 9 Feb. Image: Ticketmaster."
+  ]
+}
