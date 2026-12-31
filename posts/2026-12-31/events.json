@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "Z698xZC2Z16vuEr6Jo",
+      "name": "Gianmarco Soresi - THE MISERY LOVES TOUR",
+      "url": "https://www.ticketmaster.de/event/gianmarco-soresi-the-misery-loves-tour-tickets/1367787991?language=en-us",
+      "date": "2027-02-12",
+      "time": "22:00:00",
+      "venue": "Theater am Tanzbrunnen",
+      "city": "Cologne",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917_yH7",
+      "image": "https://s1.ticketm.net/dam/a/76c/8bddbe4c-93df-47bb-bbbd-fa495c8c676c_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G6uNZXTZk",
+      "name": "The High Kings: the Power of the People Tour",
+      "url": "https://www.ticketmaster.ie/the-high-kings-the-power-of-co-kerry-06-02-2027/event/180064D8C0FBF006",
+      "date": "2027-02-06",
+      "time": "19:30:00",
+      "venue": "Gleneagle Arena",
+      "city": "Co. Kerry",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917G5Z7",
+      "image": "https://s1.ticketm.net/dam/a/996/27eebf3b-d467-4e27-92bf-cd8dbeca5996_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17kZv0G6Cn6gHcM",
+      "name": "Rapunzel Pantomime",
+      "url": "https://www.ticketmaster.ie/rapunzel-pantomime-dublin-04-01-2027/event/180064EA87D7CB77",
+      "date": "2027-01-04",
+      "time": "18:00:00",
+      "venue": "Ambassador Theatre",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ9171qqV",
+      "image": "https://s1.ticketm.net/dam/a/d6e/7a3bd01c-214c-4da5-a9fc-7ec156f97d6e_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZ2qZ16vCbrb0p",
+      "name": "Azulmarino Baloncesto vs Baxi Ferrol",
+      "url": "https://www.ticketmaster.es/event/azulmarino-baloncesto-vs-baxi-ferrol-tickets/1398798916?language=en-us",
+      "date": "2027-01-09",
+      "time": "19:00:00",
+      "venue": "Palau Municipal Esports Son Moix",
+      "city": "Palma de Mallorca",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Sports",
+      "attractionId": "K8vZ917hOU0",
+      "image": "https://s1.ticketm.net/dam/a/966/15ae474e-2702-49af-9961-8cc595132966_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "17uOv0G6u25TDuX",
+      "name": "Dan and Phil: Hard Launch World Tour",
+      "url": "https://www.ticketmaster.co.uk/dan-and-phil-hard-launch-world-manchester-13-02-2027/event/360064D3CBFFB37E",
+      "date": "2027-02-13",
+      "time": "19:00:00",
+      "venue": "O2 Apollo Manchester",
+      "city": "Manchester",
+      "countryCode": "GB",
+      "country": "Great Britain",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ917fhh0",
+      "image": "https://s1.ticketm.net/dam/a/594/ac71f7ea-991a-47ec-b35b-efe1e3e0f594_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "Gianmarco Soresi - THE MISERY LOVES TOUR, Cologne, Germany, Fri 12 Feb. Image: Ticketmaster.",
+    "The High Kings: the Power of the People Tour, Co. Kerry, Ireland, Sat 6 Feb. Image: Ticketmaster.",
+    "Rapunzel Pantomime, Dublin, Ireland, Mon 4 Jan. Image: Ticketmaster.",
+    "Azulmarino Baloncesto vs Baxi Ferrol, Palma de Mallorca, Spain, Sat 9 Jan. Image: Ticketmaster.",
+    "Dan and Phil: Hard Launch World Tour, Manchester, Great Britain, Sat 13 Feb. Image: Ticketmaster."
+  ]
+}
