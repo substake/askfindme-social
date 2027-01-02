@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "17kZv0G6urA6CNs",
+      "name": "The High Kings",
+      "url": "https://www.ticketmaster.ie/the-high-kings-westmeath-23-01-2027/event/180064D7851CE8F1",
+      "date": "2027-01-23",
+      "time": "20:00:00",
+      "venue": "Radisson Blu Hotel Athlone",
+      "city": "Westmeath",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917Ko5f",
+      "image": "https://s1.ticketm.net/dam/a/01f/12947f38-09e6-4db7-b026-ba7aa1adf01f_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "LvZ18QYftxcu04mkK0EE9",
+      "name": "Valkoinen ruusu -viihdekonsertti: Saija Tuupanen & Mikael Konttinen",
+      "url": "https://www.universe.com/events/valkoinen-ruusu-viihdekonsertti-saija-tuupanen-mikael-konttinen-tickets-28VLB0?ref=ticketmaster",
+      "date": "2027-01-09",
+      "time": "19:00:00",
+      "venue": "Hotel Las Palmeras",
+      "city": "Fuengirola",
+      "countryCode": "ES",
+      "country": "Spain",
+      "category": "Music",
+      "attractionId": "K8vZ917ovff",
+      "image": "https://images.universe.com/88cebf57-7ab8-49c6-bcc5-776fdfdf34b6/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageWidth": 1024,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "G5diZ_o6t1I_4",
+      "name": "New York Knicks vs. Toronto Raptors",
+      "url": "https://www.ticketmaster.com/new-york-knicks-vs-toronto-raptors-new-york-new-york-01-20-2027/event/3B006511E92A8655",
+      "date": "2027-01-20",
+      "time": "19:30:00",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "countryCode": "US",
+      "country": "United States Of America",
+      "category": "Sports",
+      "attractionId": "K8vZ9171o57",
+      "image": "https://s1.ticketm.net/dam/a/948/1ab22e1c-86d1-44b3-8678-f6e9f441c948_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16v0_oPqJ",
+      "name": "Riverdance | Box-Seat in the Ticketmaster Suite",
+      "url": "https://www.ticketmaster.de/event/riverdance-%7C-box-seat-in-the-ticketmaster-suite-tickets/1919465766?language=en-us",
+      "date": "2027-02-02",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "city": "Berlin",
+      "countryCode": "DE",
+      "country": "Germany",
+      "category": "Arts & Theatre",
+      "attractionId": "K8vZ91719f7",
+      "image": "https://s1.ticketm.net/dam/a/038/62cb1def-603e-4722-a458-1858c9bb6038_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    },
+    {
+      "id": "1AbZk4NGkd9INix",
+      "name": "Titanic Live in Concert",
+      "url": "https://www.ticketmaster.ie/titanic-live-in-concert-dublin-14-02-2027/event/18006563D7A23B22",
+      "date": "2027-02-14",
+      "time": "18:00:00",
+      "venue": "3Arena",
+      "city": "Dublin",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "category": "Music",
+      "attractionId": "K8vZ917KfI0",
+      "image": "https://s1.ticketm.net/dam/a/dd0/a529abc4-941d-4064-ad11-75bfd6a1bdd0_SOURCE",
+      "imageWidth": 2426,
+      "imageCredit": "Ticketmaster"
+    }
+  ],
+  "altTexts": [
+    "The High Kings, Westmeath, Ireland, Sat 23 Jan. Image: Ticketmaster.",
+    "Valkoinen ruusu -viihdekonsertti: Saija Tuupanen & Mikael Konttinen, Fuengirola, Spain, Sat 9 Jan. Image: Ticketmaster.",
+    "New York Knicks vs. Toronto Raptors, New York, United States Of America, Wed 20 Jan. Image: Ticketmaster.",
+    "Riverdance | Box-Seat in the Ticketmaster Suite, Berlin, Germany, Tue 2 Feb. Image: Ticketmaster.",
+    "Titanic Live in Concert, Dublin, Ireland, Sun 14 Feb. Image: Ticketmaster."
+  ]
+}
